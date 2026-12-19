@@ -1,0 +1,11 @@
+# Versions utilisées pour les résultats (Windows, Python 3.14.3, Intel Arc, build XPU).
+# Installez torch/torchvision selon https://pytorch.org/get-started/locally/ (build XPU pour Intel Arc).
+torch==2.16.0
+torchvision==0.29.2
+numpy
+pandas
+matplotlib
+Pillow
+scikit-learn==1.10.0
+jupyter
+kagglehub   # facultatif : téléchargement du dataset

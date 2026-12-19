@@ -1,0 +1,28 @@
+{
+  "experiment": "B2",
+  "family": "Transfert",
+  "optimizer": "adam",
+  "lr": 0.001,
+  "lr_grid": [
+    0.001,
+    0.0003,
+    0.0001
+  ],
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "image_size": 128,
+  "epochs_max": 15,
+  "patience": 4,
+  "scheduler": "cosine",
+  "total_params": 11181642,
+  "trainable_params": 5130,
+  "best_epoch": 3,
+  "epochs_run": 7,
+  "val_f1": 0.9237287884601588,
+  "val_acc": 0.9299719887955182,
+  "train_time_s": 919.6754598617554,
+  "s_per_epoch": 131.38220855167933,
+  "device": "xpu",
+  "seed": 42,
+  "debug": false
+}

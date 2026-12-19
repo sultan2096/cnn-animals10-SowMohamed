@@ -1,0 +1,3 @@
+modèle,loss,accuracy,precision_macro,rappel_macro,f1_macro,f1_macro_val,écart_val_test
+A2 — CNN de zéro / adam,0.5357,0.8419,0.8331,0.8233,0.8274,0.8183,-0.0091
+B2 — Transfert / adam,0.272,0.9335,0.9295,0.9202,0.9245,0.9237,-0.0007

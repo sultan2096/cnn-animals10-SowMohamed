@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "image_size": 128,
+  "batch_size": 32,
+  "epochs_max": 15,
+  "patience": 4,
+  "split": "70/15/15 stratifi\u00e9",
+  "debug": false,
+  "n_total": 26179,
+  "n_kept": 26179,
+  "n_excluded": 0,
+  "torch": "2.16.0+xpu",
+  "torchvision": "0.29.2+xpu",
+  "device": "xpu"
+}

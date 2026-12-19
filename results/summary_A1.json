@@ -1,0 +1,28 @@
+{
+  "experiment": "A1",
+  "family": "CNN de z\u00e9ro",
+  "optimizer": "sgd",
+  "lr": 0.01,
+  "lr_grid": [
+    0.1,
+    0.03,
+    0.01
+  ],
+  "weight_decay": 0.0005,
+  "batch_size": 32,
+  "image_size": 128,
+  "epochs_max": 15,
+  "patience": 4,
+  "scheduler": "cosine",
+  "total_params": 1241578,
+  "trainable_params": 1241578,
+  "best_epoch": 15,
+  "epochs_run": 15,
+  "val_f1": 0.8150304438398717,
+  "val_acc": 0.829895594601477,
+  "train_time_s": 4225.981463432312,
+  "s_per_epoch": 281.73209756215414,
+  "device": "xpu",
+  "seed": 42,
+  "debug": false
+}
